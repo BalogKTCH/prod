@@ -14,4 +14,7 @@ router.post('/customers', ProductController.store)
 router.put('/customers', ProductController.update)
 router.delete('/customers', ProductController.destroy)
 
+
+
+
 export default router
